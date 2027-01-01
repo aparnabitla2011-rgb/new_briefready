@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BriefReady — Verified Project Briefs</title>
+  <link rel="stylesheet" href="/static/css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="brand" id="brandHome" role="button" tabindex="0">
+        <div class="brand-mark">B</div>
+        <div class="brand-text">
+          <div class="brand-name">BRIEFREADY</div>
+          <div class="brand-sub">Scope &amp; Brief Studio</div>
+        </div>
+      </div>
+
+      <nav class="side-nav" id="mainNav">
+        <button class="nav-item active" data-route="dashboard">
+          <span class="nav-icon">◫</span>
+          <span>Dashboard</span>
+        </button>
+        <button class="nav-item" data-route="new-request">
+          <span class="nav-icon">＋</span>
+          <span>New Request</span>
+        </button>
+        <button class="nav-item" data-route="drafts">
+          <span class="nav-icon">✎</span>
+          <span>Drafts</span>
+        </button>
+        <button class="nav-item" data-route="history">
+          <span class="nav-icon">◷</span>
+          <span>Project History</span>
+        </button>
+        <button class="nav-item" data-route="library">
+          <span class="nav-icon">▤</span>
+          <span>Question Library</span>
+        </button>
+        <div class="nav-divider"></div>
+        <button class="nav-item" data-route="settings">
+          <span class="nav-icon">⚙</span>
+          <span>Settings</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="policy-pill">
+          <span class="dot-emerald"></span>
+          Manual approval policy active
+        </div>
+        <div class="sidebar-tagline">
+          Know what was asked. Know what is missing. Agree before starting.
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <main class="main-content">
+      <div id="viewRoot" class="view-container"></div>
+    </main>
+  </div>
+
+  <!-- Modal Root -->
+  <div id="modalRoot" class="modal-backdrop hidden"></div>
+
+  <!-- Toast Container -->
+  <div id="toastRoot" class="toast-container"></div>
+
+  <script src="/static/js/api.js"></script>
+  <script src="/static/js/ui.js"></script>
+  <script src="/static/js/depmap.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
